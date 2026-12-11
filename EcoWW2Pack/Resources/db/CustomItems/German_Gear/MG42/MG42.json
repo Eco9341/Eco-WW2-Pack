@@ -82,6 +82,7 @@
         "_required": true
       }
     ],
+    "RecoilPosZMult": 0.5,
     "Weight": 6.53,
     "Width": 3,
     "Height": 2,
@@ -89,7 +90,7 @@
     "CenterOfImpact": 0,
     "RecoilForceBack": 510,
     "RecoilForceUp": 115,
-    "RecoilCamera": 0.055,
+    "RecoilCamera": 0.067,
     "RecolDispersion": 12,
     "RecoilAngle": 90,
     "RecoilStableIndexShot": 5,
