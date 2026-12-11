@@ -106,7 +106,55 @@
                     "StackObjectsCount": 999999,
                     "BuyRestrictionMax": 0
                 }
-            }
+            },
+    {
+      "_id": "6b187afe4db6ba39cc5fbe05",
+      "_tpl": "6b17ed2a04c0fa6b048cff2f",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "fullauto"
+        },
+        "BuyRestrictionMax": 1
+      }
+    },
+    {
+      "_id": "6b1879751aec9a1a2068b929",
+      "_tpl": "6b17eed604c0fa6b048cff31",
+      "parentId": "6b187afe4db6ba39cc5fbe05",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6b1879751aec9a1a2068b92a",
+      "_tpl": "6b17fb8704c0fa6b048cff37",
+      "parentId": "6b187afe4db6ba39cc5fbe05",
+      "slotId": "mod_stock_001"
+    },
+    {
+      "_id": "6b1879751aec9a1a2068b92b",
+      "_tpl": "6b17fb5d04c0fa6b048cff35",
+      "parentId": "6b187afe4db6ba39cc5fbe05",
+      "slotId": "mod_barrel_001"
+    },
+    {
+      "_id": "6b1879751aec9a1a2068b92c",
+      "_tpl": "6b17faeb04c0fa6b048cff33",
+      "parentId": "6b187afe4db6ba39cc5fbe05",
+      "slotId": "mod_handguard_001"
+    },
+    {
+      "_id": "6b1879751aec9a1a2068b92d",
+      "_tpl": "6b18000304c0fa6b048cff3b",
+      "parentId": "6b1879751aec9a1a2068b92c",
+      "slotId": "mod_bipod"
+    }
       ],
       "barter_scheme": {
         "6a0e2eb3a2e61319689ffd1b": [
@@ -140,13 +188,22 @@
               "_tpl": "5449016a4bdc2d6f028b456f"
             }
           ]
-        ]
+        ],
+    "6b187afe4db6ba39cc5fbe05": [
+      [
+        {
+          "count": 4,
+          "_tpl": "5c0530ee86f774697952d952"
+        }
+      ]
+    ]
       },
       "loyal_level_items": {
         "6a0e2eb3a2e61319689ffd1b": 2,
         "6a0e2eb3a2e61319689ffd16": 2,
         "6a1064b3b8d28122434008df": 3,
-        "6a10666eb8d28122434008e0": 2
+        "6a10666eb8d28122434008e0": 2,
+        "6b187afe4db6ba39cc5fbe05": 4
       }
     }
 }

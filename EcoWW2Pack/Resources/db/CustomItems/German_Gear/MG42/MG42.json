@@ -1,0 +1,673 @@
+{
+  "6b17ed2a04c0fa6b048cff2f": {
+    "itemTplToClone": "65fb023261d5829b2d090755",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/MG42/weapon_mg42_container.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+      {
+        "_name": "mod_magazine",
+        "_id": "65fb023261d5829b2d090756",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6b17eed604c0fa6b048cff31"
+              ]
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c394bdc2dae468b4577"
+      },
+      {
+        "_id": "65fb023261d5829b2d090757",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_stock_001",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b17fb8704c0fa6b048cff37"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "65fb023261d5829b2d090758",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_barrel_001",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b17fb5d04c0fa6b048cff35"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "65fb023261d5829b2d090759",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_handguard_001",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b17faeb04c0fa6b048cff33"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      }
+    ],
+    "Weight": 6.53,
+    "Width": 3,
+    "Height": 2,
+    "Ergonomics": 25,
+    "CenterOfImpact": 0,
+    "RecoilForceBack": 510,
+    "RecoilForceUp": 115,
+    "RecoilCamera": 0.055,
+    "RecolDispersion": 12,
+    "RecoilAngle": 90,
+    "RecoilStableIndexShot": 5,
+    "SingleFireRate": 1200,
+    "HeatFactorByShot": 1.16,
+    "HeatFactorGun": 0.98,
+    "CoolFactorGun": 3.168,
+    "DurabilityBurnRatio": 1.15,
+    "BaseMalfunctionChance": 0.1771,
+    "OperatingResource": 9000,
+    "bFirerate": 1200,
+    "Chambers": [
+      {
+        "_name": "patron_in_weapon",
+        "_id": "5bfea6e90db834001b7347f8",
+        "_parent": "5bfea6e90db834001b7347f3",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6a0cf4b799dfd9edaca1daac",
+                "6a0cf4b799dfd9edaca1daae"
+              ]
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d4af244bdc2d962f8b4571"
+      }
+    ],
+    "ammoCaliber": "Caliber792x57",
+    "defAmmo": "6a0cf4b799dfd9edaca1daac",
+    "defMagType": "6b17eed604c0fa6b048cff31"
+    },
+    "locales": {
+      "en": {
+        "name": "Maschinengewehr 42 7.92x57 general-purpose machine gun",
+        "shortName": "MG42",
+        "description": "Designed to use the standard German fully-powered 7.92×57mm Mauser rifle round and to be cheaper and easier to manufacture, the MG 42 proved to be highly reliable and easy to operate. It is most notable for its very high cyclic rate for a gun using full-power service cartridges: it averaged about 1,200 rounds per minute, compared to around 850 for the MG 34, and 450 to 600 for other common machine guns like the M1919 Browning, FM 24/29, or Bren gun. This made it extremely effective in providing suppressive fire."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 847221,
+    "handbookPriceRoubles": 743221,
+    "addtoTraders": false,
+    "masteries": true,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b187afe4db6ba39cc5fbe08",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "MG42",
+        "_parent": "6b187afe4db6ba39cc5fbe09",
+        "_items": [
+          {
+            "_id": "6b187afe4db6ba39cc5fbe09",
+            "_tpl": "6b17ed2a04c0fa6b048cff2f",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "6b1879751aec9a1a2068b929",
+            "_tpl": "6b17eed604c0fa6b048cff31",
+            "parentId": "6b187afe4db6ba39cc5fbe09",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6b1879751aec9a1a2068b92a",
+            "_tpl": "6b17fb8704c0fa6b048cff37",
+            "parentId": "6b187afe4db6ba39cc5fbe09",
+            "slotId": "mod_stock_001"
+          },
+          {
+            "_id": "6b1879751aec9a1a2068b92b",
+            "_tpl": "6b17fb5d04c0fa6b048cff35",
+            "parentId": "6b187afe4db6ba39cc5fbe09",
+            "slotId": "mod_barrel_001"
+          },
+          {
+            "_id": "6b1879751aec9a1a2068b92c",
+            "_tpl": "6b17faeb04c0fa6b048cff33",
+            "parentId": "6b187afe4db6ba39cc5fbe09",
+            "slotId": "mod_handguard_001"
+          },
+          {
+            "_id": "6b1879751aec9a1a2068b92d",
+            "_tpl": "6b18000304c0fa6b048cff3b",
+            "parentId": "6b1879751aec9a1a2068b92c",
+            "slotId": "mod_bipod"
+          }
+        ],
+        "_encyclopedia": "6b17ed2a04c0fa6b048cff2f"
+      }
+    ],
+    "traders": {
+      "PRAPOR": {
+        "6b17ed2a04c0fa6b048cff30": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 54677,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "staticLootContainers": [],
+    "masterySections": [
+      {
+        "Level2": 600,
+        "Level3": 1300,
+        "Name": "MG42",
+        "Templates": [
+          "6b17ed2a04c0fa6b048cff2f"
+        ]
+      }
+    ]
+  },
+  "6b17eed604c0fa6b048cff31": {
+    "itemTplToClone": "660ea4453786cc0af808a1be",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/MG42/mg42_mag.bundle",
+        "rcid": ""
+      },
+    "Cartridges": [
+      {
+        "_id": "660ea4453786cc0af808a1bf",
+        "_max_count": 50,
+        "_name": "cartridges",
+        "_parent": "660ea4453786cc0af808a1be",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6a0cf4b799dfd9edaca1daac",
+                "6a0cf4b799dfd9edaca1daae"
+              ]
+            }
+          ]
+        },
+        "_proto": "5748538b2459770af276a261"
+      }
+    ],
+    "Weight": 0.76,
+    "Ergonomics": -12,
+    "Recoil": 0,
+    "Accuracy": 0,
+    "LoadUnloadModifier": 0,
+    "CheckTimeModifier": 0,
+    "ExtraSizeDown": 0,
+    "MalfunctionChance": 0.01,
+    "BeltMagazineRefreshCount": 25,
+    "Height": 2,
+    "Width": 2
+    },
+    "locales": {
+      "en": {
+        "name": "MG42 7.92x57 50-round magazine",
+        "shortName": "MG42 50",
+        "description": "A 50-round magazine for the MG42 7.92x57 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 5237,
+    "handbookPriceRoubles": 4000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6b17eed604c0fa6b048cff32": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 89,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6b17faeb04c0fa6b048cff33": {
+    "itemTplToClone": "66012d003dff5074ed002e2c",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/MG42/mg42_handguard.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+      {
+        "_id": "684741fc8c438ce085b5ee40",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bipod",
+        "_parent": "66e718dc498d978477e0ba75",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6b18000304c0fa6b048cff3b"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      }
+    ],
+    "Weight": 1.65,
+    "Ergonomics": 2,
+    "Recoil": -2,
+    "Accuracy": 0,
+    "CoolFactor": 1.03,
+    "HeatFactor": 1,
+    "Height": 1,
+    "Width": 4
+    },
+    "locales": {
+      "en": {
+        "name": "MG42 handguard",
+        "shortName": "MG42",
+        "description": "The standard issue handguard for the MG42 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 8567,
+    "handbookPriceRoubles": 6432,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6b17faeb04c0fa6b048cff34": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 134,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6b17fb5d04c0fa6b048cff35": {
+    "itemTplToClone": "6601279cc752a02bbe05e692",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/MG42/mg42_barrel.bundle",
+        "rcid": ""
+      },
+    "Weight": 1.77,
+    "Ergonomics": -13,
+    "Recoil": -10,
+    "Accuracy": 0,
+    "CenterOfImpact": 0.035,
+    "DeviationCurve": 1.35,
+    "DeviationMax": 23,
+    "CoolFactor": 0.93,
+    "HeatFactor": 0.91,
+    "DurabilityBurnModificator": 1,
+    "Velocity": 0,
+    "Height": 1,
+    "Width": 4,
+    "Slots": [
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "MG42 7.92x57 530mm Heavy barrel",
+        "shortName": "MG42 20",
+        "description": "The heavy barrel for the MG42 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 31623,
+    "handbookPriceRoubles": 24600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6b17fb5d04c0fa6b048cff36": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 391,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6b17fb8704c0fa6b048cff37": {
+    "itemTplToClone": "5d120a10d7ad1a4e1026ba85",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/MG42/mg42_stock.bundle",
+        "rcid": ""
+      },
+    "Weight": 0.65,
+    "Ergonomics": 5,
+    "Recoil": -5,
+    "Accuracy": 0,
+    "CoolFactor": 1,
+    "HeatFactor": 1,
+    "DurabilityBurnModificator": 1,
+    "ExtraSizeRight": 1,
+    "Height": 1,
+    "Width": 2,
+    "Slots": [
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "MG42 Wooden Stock",
+        "shortName": "MG42",
+        "description": "The wooden stock for the MG42 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 17094,
+    "handbookPriceRoubles": 8521,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6b17fb8704c0fa6b048cff38": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 17094,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6b18000304c0fa6b048cff3b": {
+    "itemTplToClone": "56ea8222d2720b69698b4567",
+    "parentId": "55818afb4bdc2dde698b456d",
+    "handbookParentId": "5b5f71c186f77409407a7ec0",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/MG42/mg42_bipod.bundle",
+        "rcid": ""
+      },
+    "Weight": 1,
+    "Ergonomics": -10,
+    "Recoil": 0,
+    "Accuracy": 0,
+    "Height": 1,
+    "Width": 2
+    },
+    "locales": {
+      "en": {
+        "name": "MG42 bipod",
+        "shortName": "MG42",
+        "description": "A bipod for the MG42 machine gun"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 2780,
+    "handbookPriceRoubles": 1233,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 23
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6b18000304c0fa6b048cff3c": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3452,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
