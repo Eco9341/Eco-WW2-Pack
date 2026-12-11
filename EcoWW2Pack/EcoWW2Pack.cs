@@ -18,11 +18,11 @@ public record ModMetadata : IModMetadata
     public string Author { get; init; } = "Eco";
     public List<string>? Contributors { get; init; } = null;
     public SemanticVersioning.Version Version { get; init; } = new(typeof(ModMetadata).Assembly.GetName().Version?.ToString(3));
-    public Range SptVersion { get; init; } = new("~4.1.2");
+    public Range SptVersion { get; init; } = new("~4.1.6");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, Range>? ModDependencies { get; init; } = new()
     {
-        { "com.wtt.commonlib", new Range("~3.0.3") }
+        { "com.wtt.commonlib", new Range("~3.0.8") }
     };
     public string? Url { get; init; }
     public bool HasPrepatcher { get; init; } = false;
@@ -75,6 +75,16 @@ public class EcoWW2PackPostSptLoad(
         if (items.TryGetValue("6a0ced4599dfd9edaca1daaa", out var kar98mag))
         {
             AddAmmoToFilter(kar98mag.Properties.Cartridges.FirstOrDefault()?.Properties.Filters.FirstOrDefault()?.Filter);
+        }
+        
+        if (items.TryGetValue("6b17ed2a04c0fa6b048cff2f", out var mg42))
+        {
+            AddAmmoToFilter(mg42.Properties.Chambers.FirstOrDefault()?.Properties.Filters.FirstOrDefault()?.Filter);
+        }
+
+        if (items.TryGetValue("6b17eed604c0fa6b048cff31", out var mg42mag))
+        {
+            AddAmmoToFilter(mg42mag.Properties.Cartridges.FirstOrDefault()?.Properties.Filters.FirstOrDefault()?.Filter);
         }
 
         return Task.CompletedTask;
